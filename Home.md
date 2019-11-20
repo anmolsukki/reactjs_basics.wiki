@@ -29,9 +29,11 @@ shouldComponentUpdate = (nextProps, nextState) => {
 getSnapshotBeforeUpdate = () => {
     console.log("Test")
     // return null
+    // return {message: "SanapShot!"}
 }
 
-componentDidUpdate = () => {
+componentDidUpdate = (prevProps, prevState, snapshot) => {
     console.log("Test")
+    console.log("snapshot===>>", snapshot)
 }
 ```
