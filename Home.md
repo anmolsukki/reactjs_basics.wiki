@@ -19,7 +19,7 @@ componentWillUpdate = (nextProps, nextState) => {
 ```
 
 LC 2. 
-```
+```jsx
 shouldComponentUpdate = (nextProps, nextState) => {
     console.log("nextProps===>>>", nextProps)
     console.log("nextState===>>>", nextState)
