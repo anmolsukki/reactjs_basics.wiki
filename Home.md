@@ -1,5 +1,7 @@
 # Lifecycle
 
+LC 1.
+
 ```jsx
 shouldComponentUpdate = (nextProps, nextState) => {
     console.log("nextProps===>>>", nextProps)
@@ -13,5 +15,23 @@ componentWillUpdate = (nextProps, nextState) => {
         this.setState({
         })
     }
+}
+```
+
+LC 2. 
+```
+shouldComponentUpdate = (nextProps, nextState) => {
+    console.log("nextProps===>>>", nextProps)
+    console.log("nextState===>>>", nextState)
+    return true
+}
+
+getSnapshotBeforeUpdate = () => {
+    console.log("Test")
+    // return null
+}
+
+componentDidUpdate = () => {
+    console.log("Test")
 }
 ```
