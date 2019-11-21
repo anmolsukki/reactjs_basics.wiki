@@ -37,3 +37,30 @@ componentDidUpdate = (prevProps, prevState, snapshot) => {
     console.log("snapshot===>>", snapshot)
 }
 ```
+
+#### LS3:-
+
+```jsx
+componentWillUnmount() {
+    console.log("unmount===>>")
+}
+```
+Note:- Run right before the component is removed (cleanUp Work).
+
+
+#### Hooks1
+
+```jsx
+useEffect(() => {
+    console.log("useEffect===>>")
+    setTimeout(() => {
+        alert("saved data to cloud")
+    }, 1000)
+}, [])
+```
+
+Note:- [ ] point all the variable or data.
+
+we can write [ ] as requirement else not
+
+we can write multiple useEffect
